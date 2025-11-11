@@ -1,0 +1,54 @@
+# ============================================
+# ARCHIVO .gitignore PARA PROYECTO STREAMLIT PYTHON
+# ============================================
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+.venv/
+.python-version
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de configuración de IDEs
+.vscode/
+.idea/
+
+# Archivos de logs o caché
+*.log
+*.out
+*.bak
+*.swp
+*.tmp
+*.old
+.cache/
+.pytest_cache/
+.streamlit/
+
+# Archivos generados por Streamlit/Folium
+mapa_cuenca.html
+
+# Librerías descargadas
+*.egg-info/
+dist/
+build/
+
+# Archivos de Jupyter o notebooks
+.ipynb_checkpoints
+
+# Archivos de datos temporales
+*.csv
+*.xlsx
+*.json
+
+# ============================================
+# FIN
+# ============================================
